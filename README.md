@@ -21,11 +21,13 @@ git checkout -b draft
 **2. Run the products seed file to create `products_db` for Part 2:**
 
 **Mac:**
+
 ```sh
 psql -f products_seed.sql
 ```
 
 **Windows/WSL:**
+
 ```sh
 sudo -u postgres psql -f products_seed.sql
 ```
@@ -33,11 +35,13 @@ sudo -u postgres psql -f products_seed.sql
 **3. Connect to `products_db` to work on Part 2 queries:**
 
 **Mac:**
+
 ```sh
 psql products_db
 ```
 
 **Windows/WSL:**
+
 ```sh
 sudo -u postgres psql products_db
 ```
@@ -45,11 +49,13 @@ sudo -u postgres psql products_db
 **4. Work on Part 1** by writing your table design in `create-and-seed.sql`. When you're done, run it to verify it works:
 
 **Mac:**
+
 ```sh
 psql -f create-and-seed.sql
 ```
 
 **Windows/WSL:**
+
 ```sh
 sudo -u postgres psql -f create-and-seed.sql
 ```
@@ -66,17 +72,17 @@ Your file must run without errors from top to bottom using `psql -f create-and-s
 
 Your `create-and-seed.sql` seed file must satisfy the following requirements
 
-- [ ] Creates a new database with an appropriate name
-- [ ] Connects to the database after creating it
-- [ ] Creates a new table with an appropriate name
-- [ ] The seed file can be executed multiple times without causing errors related to the database and/or table already existing
-- [ ] The table has a primary key column with unique, auto-generated, and sequential values
-- [ ] The table has at least 5 additional columns beyond the primary key
-- [ ] The table has at least 3 different data types used
-- [ ] The table has at least one `NOT NULL` constraint
-- [ ] The table has at least one `DEFAULT` value
-- [ ] The table has at least one `UNIQUE` constraint
-- [ ] The table has at least 8 rows of seed data inserted
+- [x] Creates a new database with an appropriate name
+- [x] Connects to the database after creating it
+- [x] Creates a new table with an appropriate name
+- [x] The seed file can be executed multiple times without causing errors related to the database and/or table already existing
+- [x] The table has a primary key column with unique, auto-generated, and sequential values
+- [x] The table has at least 5 additional columns beyond the primary key
+- [x] The table has at least 3 different data types used
+- [x] The table has at least one `NOT NULL` constraint
+- [x] The table has at least one `DEFAULT` value
+- [x] The table has at least one `UNIQUE` constraint
+- [x] The table has at least 8 rows of seed data inserted
 
 ---
 
@@ -107,28 +113,31 @@ Which gives us `39.56`!
 ### Grading: Queries (18 pts)
 
 **Part 2A: Aggregate Functions**
-- [ ] 1. Total number of products
-- [ ] 2. Number of products in the `'electronics'` category
-- [ ] 3. Total units in stock across all products
-- [ ] 4. Average price across all products (rounded to 2 decimal places)
-- [ ] 5. Lowest and highest prices (in a single query)
-- [ ] 6. Lowest and highest ratings (in a single query)
-- [ ] 7. Total stock for the `'sports'` category
+
+- [x] 1. Total number of products
+- [x] 2. Number of products in the `'electronics'` category
+- [x] 3. Total units in stock across all products
+- [x] 4. Average price across all products (rounded to 2 decimal places)
+- [x] 5. Lowest and highest prices (in a single query)
+- [x] 6. Lowest and highest ratings (in a single query)
+- [x] 7. Total stock for the `'sports'` category
 
 **Part 2B: GROUP BY**
-- [ ] 8. Product count per category
-- [ ] 9. Average price per category, rounded to 2 decimal places, ordered most to least expensive
-- [ ] 10. Total stock per category, ordered most to least
-- [ ] 11. Highest product price per category, ordered alphabetically
-- [ ] 12. Average rating per brand, rounded to 2 decimal places, ordered highest to lowest
-- [ ] 13. Product count per brand, ordered highest to lowest
+
+- [x] 8. Product count per category
+- [x] 9. Average price per category, rounded to 2 decimal places, ordered most to least expensive
+- [x] 10. Total stock per category, ordered most to least
+- [x] 11. Highest product price per category, ordered alphabetically
+- [x] 12. Average rating per brand, rounded to 2 decimal places, ordered highest to lowest
+- [x] 13. Product count per brand, ordered highest to lowest
 
 **Part 2C: HAVING**
-- [ ] 14. Categories with more than 3 products
-- [ ] 15. Categories with an average price above $80, rounded to 2 decimal places
-- [ ] 16. Brands with an average rating above 4.5, rounded to 2 decimal places
-- [ ] 17. Among products under $150, categories with an average rating above 4.4, rounded to 2 decimal places
-- [ ] 18. Brands that carry more than one product
+
+- [x] 14. Categories with more than 3 products
+- [x] 15. Categories with an average price above $80, rounded to 2 decimal places
+- [x] 16. Brands with an average rating above 4.5, rounded to 2 decimal places
+- [x] 17. Among products under $150, categories with an average rating above 4.4, rounded to 2 decimal places
+- [x] 18. Brands that carry more than one product
 
 ---
 
