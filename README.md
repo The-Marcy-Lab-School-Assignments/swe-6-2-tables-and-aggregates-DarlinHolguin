@@ -114,30 +114,30 @@ Which gives us `39.56`!
 
 **Part 2A: Aggregate Functions**
 
-- [ ] 1. Total number of products
-- [ ] 2. Number of products in the `'electronics'` category
-- [ ] 3. Total units in stock across all products
-- [ ] 4. Average price across all products (rounded to 2 decimal places)
-- [ ] 5. Lowest and highest prices (in a single query)
-- [ ] 6. Lowest and highest ratings (in a single query)
-- [ ] 7. Total stock for the `'sports'` category
+- [x] 1. Total number of products
+- [x] 2. Number of products in the `'electronics'` category
+- [x] 3. Total units in stock across all products
+- [x] 4. Average price across all products (rounded to 2 decimal places)
+- [x] 5. Lowest and highest prices (in a single query)
+- [x] 6. Lowest and highest ratings (in a single query)
+- [x] 7. Total stock for the `'sports'` category
 
 **Part 2B: GROUP BY**
 
-- [ ] 8. Product count per category
-- [ ] 9. Average price per category, rounded to 2 decimal places, ordered most to least expensive
-- [ ] 10. Total stock per category, ordered most to least
-- [ ] 11. Highest product price per category, ordered alphabetically
-- [ ] 12. Average rating per brand, rounded to 2 decimal places, ordered highest to lowest
-- [ ] 13. Product count per brand, ordered highest to lowest
+- [x] 8. Product count per category
+- [x] 9. Average price per category, rounded to 2 decimal places, ordered most to least expensive
+- [x] 10. Total stock per category, ordered most to least
+- [x] 11. Highest product price per category, ordered alphabetically
+- [x] 12. Average rating per brand, rounded to 2 decimal places, ordered highest to lowest
+- [x] 13. Product count per brand, ordered highest to lowest
 
 **Part 2C: HAVING**
 
-- [ ] 14. Categories with more than 3 products
-- [ ] 15. Categories with an average price above $80, rounded to 2 decimal places
-- [ ] 16. Brands with an average rating above 4.5, rounded to 2 decimal places
-- [ ] 17. Among products under $150, categories with an average rating above 4.4, rounded to 2 decimal places
-- [ ] 18. Brands that carry more than one product
+- [x] 14. Categories with more than 3 products
+- [x] 15. Categories with an average price above $80, rounded to 2 decimal places
+- [x] 16. Brands with an average rating above 4.5, rounded to 2 decimal places
+- [x] 17. Among products under $150, categories with an average rating above 4.4, rounded to 2 decimal places
+- [x] 18. Brands that carry more than one product
 
 ---
 
